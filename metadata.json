@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Warehouse Inventory Visualizer",
+  "description": "A web application to manage and visualize warehouse inventory with a top-down view of item locations on racks, powered by Gemini for inventory analysis.",
+  "requestFramePermissions": []
+}
